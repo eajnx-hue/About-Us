@@ -1,0 +1,212 @@
+
+
+
+* {
+    box-sizing: border-box;
+}
+
+body {
+    margin: 0;
+    background-color: #F2EFF7;
+    font-family: Arial, sans-serif;
+    color: #493961;
+}
+
+
+
+.wrapper {
+    width: 90%;
+    max-width: 1000px;
+    margin: 30px auto;
+    background-color: #FFFAFF;
+    border-radius: 25px;
+    overflow: hidden;
+    box-shadow: 0 5px 15px #00000015;
+}
+
+
+
+header {
+    background-color: #343047;
+    color: white;
+    text-align: center;
+    padding: 20px;
+}
+
+header h2 {
+    margin: 0 0 15px;
+}
+
+nav a {
+    color: white;
+    text-decoration: none;
+    margin: 10px;
+    font-size: 14px;
+}
+
+nav a:hover {
+    color: #D2B7E5;
+}
+
+
+
+.hero {
+    background-color: #EEE8FA;
+    text-align: center;
+    padding: 40px 20px;
+}
+
+.hero h1 {
+    font-size: 36px;
+    margin: 0;
+}
+
+
+
+.profile-row {
+    display: flex;
+    justify-content: center;
+    flex-wrap: wrap;
+    gap: 40px;
+    margin-top: 30px;
+}
+
+.profile-card {
+    text-align: center;
+}
+
+.profile-card h3 {
+    margin-bottom: 5px;
+}
+
+.profile-card p {
+    margin-top: 5px;
+}
+
+
+
+.profile-card img {
+    width: 150px;
+    height: 150px;
+    border-radius: 50%;
+    object-fit: cover;
+    border: 5px solid white;
+    background-color: #C8B3DF;
+}
+
+
+
+.about {
+    background-color: #E9DFF5;
+    text-align: center;
+    border-radius: 25px;
+    padding: 25px;
+    margin: 20px;
+}
+
+
+
+.school {
+    background-color: #F8EDCF;
+    text-align: center;
+    color: #786132;
+    border-radius: 25px;
+    padding: 25px;
+    margin: 20px;
+}
+
+
+
+.judul {
+    text-align: center;
+    margin-top: 30px;
+}
+
+
+
+.container {
+    display: flex;
+    justify-content: center;
+    flex-wrap: wrap;
+    gap: 15px;
+    margin: 20px;
+}
+
+
+
+.card {
+    flex: 1;
+    min-width: 150px;
+    padding: 20px;
+    border-radius: 20px;
+    text-align: center;
+    transition: 0.3s;
+}
+
+
+
+.pink {
+    background-color: #F8DCE8;
+}
+
+
+
+.purple {
+    background-color: #DDD1F4;
+}
+
+
+
+.blue {
+    background-color: #D7E8F7;
+}
+
+
+
+.card:hover {
+    transform: translateY(-5px);
+    box-shadow: 0 5px 15px #00000015;
+}
+
+
+
+.memories {
+    background-color: #DFEDDF;
+    color: #486C4F;
+    text-align: center;
+    border-radius: 25px;
+    padding: 25px;
+    margin: 20px;
+}
+
+
+
+.memories img {
+    width: 400px;
+    height: auto;
+    max-width: 100%;
+    border-radius: 20px;
+    border: 5px solid white;
+    margin-top: 10px;
+}
+
+.memories p {
+    font-style: italic;
+}
+
+
+
+footer {
+    background-color: #343047;
+    color: white;
+    text-align: center;
+    padding: 25px;
+}
+
+footer h3 {
+    margin: 5px;
+}
+
+footer p {
+    font-size: 13px;
+}
